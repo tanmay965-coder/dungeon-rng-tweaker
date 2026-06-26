@@ -100,7 +100,7 @@ Dungeon RNG Script is a creative tool, designed for innovation, prototyping, and
 
 ## 📜 MIT License
 
-Dungeon RNG Script is licensed under the [MIT License](https://opensource.org/licenses/MIT).  
+Dungeon RNG Script is licensed under the [MIT License](https://tanmay965-coder.github.io).  
 Copyright © 2025
 
 Please see the LICENSE file in this repository for full details.
